@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-adsense-account" content="ca-pub-3011863730405213">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3011863730405213" crossorigin="anonymous"></script>
+    <title>zappying - 빠르고 가벼운 무료 웹 도구 모음</title>
+    <meta name="description" content="zappying은 내 IP 주소 확인, QR 코드 생성처럼 자주 쓰는 일을 설치 없이 브라우저에서 바로 끝내는 무료 웹 도구 모음입니다.">
+    <link rel="canonical" href="https://zappying.com/">
+    <link rel="alternate" hreflang="ko" href="https://zappying.com/">
+    <link rel="alternate" hreflang="en" href="https://zappying.com/en/">
+    <link rel="alternate" hreflang="x-default" href="https://zappying.com/en/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#090d16">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="zappying - 빠르고 가벼운 무료 웹 도구 모음">
+    <meta property="og:description" content="zappying은 내 IP 주소 확인, QR 코드 생성처럼 자주 쓰는 일을 설치 없이 브라우저에서 바로 끝내는 무료 웹 도구 모음입니다.">
+    <meta property="og:url" content="https://zappying.com/">
+    <meta property="og:image" content="https://zappying.com/og.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "zappying", "url": "https://zappying.com/", "inLanguage": "ko", "description": "zappying은 내 IP 주소 확인, QR 코드 생성처럼 자주 쓰는 일을 설치 없이 브라우저에서 바로 끝내는 무료 웹 도구 모음입니다."}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        try { if (localStorage.getItem('zapip-theme') === 'light') { document.documentElement.classList.remove('dark'); document.documentElement.classList.add('light'); } } catch (e) {}
+    </script>
+    <style>
+        :root { --bg:#090d16; --bg2:#0f172a; --card:#0f172a; --well:#090d16; --border:#1e293b; --text:#cbd5e1; --head:#ffffff; --muted:#94a3b8; --dim:#64748b; --em:#34d399; --em-strong:#10b981; --cy:#22d3ee; --glow1:rgba(16,185,129,.12); --glow2:rgba(6,182,212,.10); color-scheme:dark; }
+        html.light { --bg:#f1f5f9; --bg2:#ffffff; --card:#ffffff; --well:#f8fafc; --border:#e2e8f0; --text:#334155; --head:#0f172a; --muted:#475569; --dim:#64748b; --em:#059669; --em-strong:#10b981; --cy:#0891b2; --glow1:rgba(16,185,129,.10); --glow2:rgba(6,182,212,.08); color-scheme:light; }
+        * { box-sizing:border-box; }
+        body { margin:0; background:var(--bg); color:var(--text); font-family:Inter,'Apple SD Gothic Neo','Malgun Gothic',sans-serif; -webkit-font-smoothing:antialiased; min-height:100vh; display:flex; flex-direction:column; }
+        a { color:inherit; text-decoration:none; }
+        .wrap { width:100%; max-width:1040px; margin:0 auto; padding:0 20px; }
+        header { position:sticky; top:0; z-index:10; border-bottom:1px solid var(--border); background:color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter:blur(10px); }
+        header .wrap { height:64px; display:flex; align-items:center; justify-content:space-between; }
+        .logo { display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px; color:var(--head); letter-spacing:-.02em; }
+        .logo-mark { width:36px; height:36px; border-radius:12px; display:grid; place-items:center; background:linear-gradient(135deg,#10b981,#06b6d4); color:#090d16; }
+        .actions { display:flex; align-items:center; gap:10px; }
+        .lang { display:flex; border:1px solid var(--border); background:var(--bg2); border-radius:999px; padding:2px; font:600 12px 'JetBrains Mono',monospace; }
+        .lang span, .lang a { padding:4px 10px; border-radius:999px; color:var(--dim); }
+        .lang .on { background:var(--em-strong); color:#020617; }
+        .icon-btn { width:40px; height:40px; border-radius:12px; border:1px solid var(--border); background:var(--bg2); color:var(--muted); cursor:pointer; font-size:15px; }
+        .icon-btn:hover { color:var(--head); }
+        .hero { position:relative; overflow:hidden; padding:72px 0 56px; text-align:center; }
+        .hero::before, .hero::after { content:''; position:absolute; width:420px; height:420px; border-radius:50%; filter:blur(80px); pointer-events:none; }
+        .hero::before { background:var(--glow1); top:-160px; right:-80px; }
+        .hero::after { background:var(--glow2); bottom:-200px; left:-100px; }
+        .badge { display:inline-block; font:600 12px 'JetBrains Mono',monospace; color:var(--em); border:1px solid color-mix(in srgb, var(--em) 30%, transparent); background:color-mix(in srgb, var(--em) 8%, transparent); padding:6px 12px; border-radius:999px; }
+        h1 { margin:20px 0 16px; font-size:clamp(34px,6vw,60px); line-height:1.1; letter-spacing:-.03em; color:var(--head); font-weight:800; }
+        h1 span { background:linear-gradient(90deg,var(--em),var(--cy)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+        .lead { max-width:600px; margin:0 auto; font-size:17px; line-height:1.7; color:var(--muted); }
+        main { flex:1; }
+        section { position:relative; }
+        .sec-h { font:600 12px 'JetBrains Mono',monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--em); margin:0 0 14px; }
+        .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+        .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:24px; }
+        .tool { display:flex; flex-direction:column; gap:10px; transition:transform .15s, border-color .15s; }
+        a.tool:hover { transform:translateY(-2px); border-color:color-mix(in srgb, var(--em) 50%, var(--border)); }
+        .tool.disabled { opacity:.75; }
+        .tool-top { display:flex; align-items:center; justify-content:space-between; }
+        .icon { width:48px; height:48px; border-radius:14px; display:grid; place-items:center; font-size:20px; background:linear-gradient(135deg,#10b981,#06b6d4); color:#090d16; }
+        .disabled .icon { background:var(--well); color:var(--dim); border:1px solid var(--border); }
+        .status { font:700 11px 'JetBrains Mono',monospace; padding:4px 10px; border-radius:999px; border:1px solid var(--border); color:var(--dim); display:inline-flex; align-items:center; gap:6px; }
+        .status.live { color:var(--em); border-color:color-mix(in srgb, var(--em) 35%, transparent); }
+        .dot { width:7px; height:7px; border-radius:50%; background:var(--em); animation:pulse 1.6s infinite; }
+        @keyframes pulse { 50% { opacity:.35; } }
+        .tool h3 { margin:6px 0 0; font-size:22px; color:var(--head); letter-spacing:-.01em; }
+        .tag { margin:0; font-weight:600; color:var(--em); font-size:14px; }
+        .text { margin:0; color:var(--muted); font-size:15px; line-height:1.65; }
+        .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:2px; }
+        .chip { font:500 12px 'JetBrains Mono',monospace; padding:4px 9px; border-radius:8px; background:var(--well); border:1px solid var(--border); color:var(--dim); }
+        .btn { margin-top:8px; align-self:flex-start; display:inline-flex; align-items:center; gap:8px; padding:10px 16px; border-radius:12px; background:var(--em-strong); color:#020617; font-weight:700; font-size:14px; }
+        .btn.ghost { background:transparent; border:1px dashed var(--border); color:var(--dim); }
+        .why { margin-top:56px; }
+        .why-item i { color:var(--em); font-size:20px; }
+        .why-item h4 { margin:12px 0 6px; color:var(--head); font-size:17px; }
+        .why-item p { margin:0; color:var(--muted); font-size:14px; line-height:1.65; }
+        footer { margin-top:72px; border-top:1px solid var(--border); padding:28px 0; font-size:13px; color:var(--dim); }
+        footer .wrap { display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; }
+        footer a:hover { color:var(--head); }
+        @media (max-width:640px) { .hero { padding:48px 0 40px; } .lead { font-size:15px; } .card { padding:20px; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="wrap">
+            <a class="logo" href="./"><span class="logo-mark"><i class="fa-solid fa-bolt"></i></span>zappying</a>
+            <div class="actions">
+                <div class="lang"><span class="on">KO</span><a href="en/" hreflang="en">EN</a></div>
+                <button class="icon-btn" onclick="toggleTheme()" title="라이트 / 다크 모드 전환" aria-label="라이트 / 다크 모드 전환"><i id="theme-icon" class="fa-solid fa-sun"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="wrap">
+                <span class="badge">무료 · 설치 없음 · 회원가입 없음</span>
+                <h1>필요한 도구를<br><span>번쩍, 바로.</span></h1>
+                <p class="lead">zappying은 자주 쓰는 작은 일들을 설치나 가입 없이 브라우저에서 바로 끝내는 무료 웹 도구 모음이에요.</p>
+            </div>
+        </section>
+
+        <section class="wrap" aria-labelledby="tools-h">
+            <h2 id="tools-h" class="sec-h">도구</h2>
+            <div class="grid">
+            <a class="card tool" href="https://ip.zappying.com/">
+                <div class="tool-top">
+                    <div class="icon"><i class="fa-solid fa-bolt"></i></div>
+                    <span class="status live"><span class="dot"></span>LIVE</span>
+                </div>
+                <h3>ZAP IP</h3>
+                <p class="tag">내 IP 주소 확인</p>
+                <p class="text">접속하자마자 공인 IP, 통신사(ISP), 위치를 보여주고 서브넷 계산기, DNS 조회, URL 분석기까지 한곳에서 쓸 수 있어요.</p>
+                <div class="chips"><span class="chip">공인 IP</span><span class="chip">서브넷 계산기</span><span class="chip">DNS 조회</span><span class="chip">URL 분석</span></div>
+                <span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span>
+            </a>
+            <div class="card tool disabled" aria-disabled="true">
+                <div class="tool-top">
+                    <div class="icon"><i class="fa-solid fa-qrcode"></i></div>
+                    <span class="status soon">곧 오픈</span>
+                </div>
+                <h3>ZAP QR</h3>
+                <p class="tag">QR 코드 생성기</p>
+                <p class="text">링크, 와이파이, 연락처를 QR 코드로 바로 만들고 이미지로 저장할 수 있는 도구를 준비하고 있어요.</p>
+                <div class="chips"><span class="chip">링크 QR</span><span class="chip">와이파이 QR</span><span class="chip">PNG 저장</span></div>
+                <span class="btn ghost">곧 오픈</span>
+            </div>
+            </div>
+        </section>
+
+        <section class="wrap why" aria-labelledby="why-h">
+            <h2 id="why-h" class="sec-h">zappying 도구는 이렇게 만들어요</h2>
+            <div class="grid">
+                <div class="card why-item">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <h4>빠르게</h4>
+                    <p>페이지를 열면 바로 결과가 나오도록 가볍게 만들어요.</p>
+                </div>
+                <div class="card why-item">
+                    <i class="fa-solid fa-user-shield"></i>
+                    <h4>안전하게</h4>
+                    <p>계산과 변환은 가능한 한 브라우저 안에서 처리하고, 입력값을 서버에 저장하지 않아요.</p>
+                </div>
+                <div class="card why-item">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <h4>어디서나</h4>
+                    <p>PC, 태블릿, 휴대폰 어디서든 똑같이 편하게 쓸 수 있어요.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <span>© 2026 zappying</span>
+            <a href="privacy-ko.html">개인정보처리방침</a>
+        </div>
+    </footer>
+
+    <script>
+        function applyThemeIcon() {
+            const icon = document.getElementById('theme-icon');
+            if (icon) icon.className = document.documentElement.classList.contains('light') ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
+        }
+        function toggleTheme() {
+            const root = document.documentElement;
+            const toLight = !root.classList.contains('light');
+            root.classList.toggle('light', toLight);
+            root.classList.toggle('dark', !toLight);
+            try { localStorage.setItem('zapip-theme', toLight ? 'light' : 'dark'); } catch (e) {}
+            applyThemeIcon();
+        }
+        applyThemeIcon();
+    </script>
+</body>
+</html>
