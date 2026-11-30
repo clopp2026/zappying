@@ -49,7 +49,7 @@
         .badge { display:inline-block; font:600 12px 'JetBrains Mono',monospace; color:var(--em); border:1px solid color-mix(in srgb, var(--em) 30%, transparent); background:color-mix(in srgb, var(--em) 8%, transparent); padding:6px 12px; border-radius:999px; }
         h1 { margin:20px 0 16px; font-size:clamp(34px,6vw,60px); line-height:1.1; letter-spacing:-.03em; color:var(--head); font-weight:800; }
         h1 span { background:linear-gradient(90deg,var(--em),var(--cy)); -webkit-background-clip:text; background-clip:text; color:transparent; }
-        .lead { max-width:640px; margin:0 auto; font-size:17px; line-height:1.75; color:var(--muted); word-break:keep-all; overflow-wrap:break-word; text-wrap:balance; }
+        .lead { max-width:780px; margin:0 auto; font-size:17px; line-height:1.75; color:var(--muted); word-break:keep-all; overflow-wrap:break-word; text-wrap:balance; }
         .lead .nw { white-space:nowrap; }
         h1 { word-break:keep-all; }
         main { flex:1; }
@@ -100,7 +100,7 @@
             <div class="wrap">
                 <span class="badge">무료 · 설치 없음 · 회원가입 없음</span>
                 <h1>필요한 도구를<br><span>번쩍, 바로.</span></h1>
-                <p class="lead"><span class="nw">자주 쓰는 작은 일들을</span> <br class="br-md"><span class="nw">설치나 가입 없이</span> <span class="nw">브라우저에서 바로 끝내는</span> <span class="nw">무료 웹 도구 모음이에요.</span></p>
+                <p class="lead"><span class="nw">자주 쓰는 작은 일들을</span> <span class="nw">설치나 가입 없이</span> <span class="nw">브라우저에서 바로 끝내는</span> <span class="nw">무료 웹 도구 모음이에요.</span></p>
             </div>
         </section>
 
@@ -118,17 +118,17 @@
                 <div class="chips"><span class="chip">공인 IP</span><span class="chip">서브넷 계산기</span><span class="chip">DNS 조회</span><span class="chip">URL 분석</span></div>
                 <span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span>
             </a>
-            <div class="card tool disabled" aria-disabled="true">
+            <a class="card tool" href="https://qr.zappying.com/">
                 <div class="tool-top">
                     <div class="icon"><i class="fa-solid fa-qrcode"></i></div>
-                    <span class="status soon">곧 오픈</span>
+                    <span class="status live"><span class="dot"></span>LIVE</span>
                 </div>
                 <h3>ZAP QR</h3>
                 <p class="tag">QR 코드 생성기</p>
-                <p class="text">링크, 와이파이, 연락처를 QR 코드로 바로 만들고 이미지로 저장할 수 있는 도구를 준비하고 있어요.</p>
-                <div class="chips"><span class="chip">링크 QR</span><span class="chip">와이파이 QR</span><span class="chip">PNG 저장</span></div>
-                <span class="btn ghost">곧 오픈</span>
-            </div>
+                <p class="text">링크, 텍스트, 와이파이, 연락처를 QR 코드로 바로 만들고 색상·크기를 바꿔 PNG·SVG로 저장할 수 있어요.</p>
+                <div class="chips"><span class="chip">링크 QR</span><span class="chip">와이파이 QR</span><span class="chip">PNG·SVG 저장</span></div>
+                <span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span>
+            </a>
             </div>
         </section>
 
