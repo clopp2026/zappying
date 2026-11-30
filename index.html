@@ -50,7 +50,7 @@
         h1 { margin:20px 0 16px; font-size:clamp(34px,6vw,60px); line-height:1.1; letter-spacing:-.03em; color:var(--head); font-weight:800; }
         h1 span { background:linear-gradient(90deg,var(--em),var(--cy)); -webkit-background-clip:text; background-clip:text; color:transparent; }
         .lead { max-width:640px; margin:0 auto; font-size:17px; line-height:1.75; color:var(--muted); word-break:keep-all; overflow-wrap:break-word; text-wrap:balance; }
-        .lead .br-sm { display:none; }
+        .lead .nw { white-space:nowrap; }
         h1 { word-break:keep-all; }
         main { flex:1; }
         section { position:relative; }
@@ -81,7 +81,7 @@
         footer { margin-top:72px; border-top:1px solid var(--border); padding:28px 0; font-size:13px; color:var(--dim); }
         footer .wrap { display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; }
         footer a:hover { color:var(--head); }
-        @media (max-width:640px) { .hero { padding:48px 0 40px; } .lead { font-size:15.5px; padding:0 4px; } .lead .br-md { display:none; } .lead .br-sm { display:inline; } .card { padding:20px; } }
+        @media (max-width:640px) { .hero { padding:48px 0 40px; } .lead { font-size:15.5px; padding:0 4px; } .lead .br-md { display:none; } .card { padding:20px; } }
     </style>
 </head>
 <body>
@@ -100,7 +100,7 @@
             <div class="wrap">
                 <span class="badge">무료 · 설치 없음 · 회원가입 없음</span>
                 <h1>필요한 도구를<br><span>번쩍, 바로.</span></h1>
-                <p class="lead">자주 쓰는 작은 일들을 <br class="br-md">설치나 가입 없이 브라우저에서 바로 끝내는 <br class="br-sm">무료 웹 도구 모음이에요.</p>
+                <p class="lead"><span class="nw">자주 쓰는 작은 일들을</span> <br class="br-md"><span class="nw">설치나 가입 없이</span> <span class="nw">브라우저에서 바로 끝내는</span> <span class="nw">무료 웹 도구 모음이에요.</span></p>
             </div>
         </section>
 
