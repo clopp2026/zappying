@@ -65,12 +65,12 @@
         <div class="kicker">Privacy Policy</div>
         <h1>개인정보처리방침</h1>
         <p class="meta">시행일: 2026년 11월 30일 · 운영자: DONGJIN PARK</p>
-        <p class="lead">DONGJIN PARK(이하 "운영자")는 ZAPPYING(zappying.com)과 그 하위 도메인(ip.zappying.com, qr.zappying.com, photo.zappying.com, calc.zappying.com 등)에서 제공하는 무료 웹 도구(이하 "서비스")를 운영하면서 「개인정보 보호법」 등 관련 법령을 지키고, 이용자의 개인정보를 소중히 다룹니다. 이 방침은 ZAPPYING의 모든 도구에 공통으로 적용됩니다.</p>
+        <p class="lead">DONGJIN PARK(이하 "운영자")는 ZAPPYING(zappying.com)과 그 하위 도메인(ip.zappying.com, qr.zappying.com, photo.zappying.com, calc.zappying.com, luck.zappying.com 등)에서 제공하는 무료 웹 도구(이하 "서비스")를 운영하면서 「개인정보 보호법」 등 관련 법령을 지키고, 이용자의 개인정보를 소중히 다룹니다. 이 방침은 ZAPPYING의 모든 도구에 공통으로 적용됩니다.</p>
         <div class="box"><b>회원가입이나 로그인 없이</b> 이용할 수 있으며, 운영자는 이용자의 IP 주소나 입력값을 별도의 서버에 저장하지 않습니다.</div>
 
         <div class="card">
             <h2>1. 브라우저에서 처리되는 정보</h2>
-            <p>서브넷 계산, URL 분석, QR 코드 생성(ZAP QR), 사진 압축·HEIC 변환·증명사진 규격 맞추기(ZAP PHOTO), 연봉 실수령액·퇴직금·나이·날짜 계산(ZAP CALC) 등 계산·변환 기능은 이용자의 브라우저 안에서만 처리되며 운영자에게 전송되지 않습니다. ZAP PHOTO에서 선택한 사진은 서버로 업로드되거나 저장되지 않습니다. 화면 해상도, 운영체제, 언어, User-Agent 정보는 브라우저가 제공하는 값을 화면에 표시하는 용도로만 사용합니다.</p>
+            <p>서브넷 계산, URL 분석, QR 코드 생성(ZAP QR), 사진 압축·HEIC 변환·증명사진 규격 맞추기(ZAP PHOTO), 연봉 실수령액·퇴직금·나이·날짜 계산(ZAP CALC), 운세 계산(ZAP LUCK) 등 계산·변환 기능은 이용자의 브라우저 안에서만 처리되며 운영자에게 전송되지 않습니다. ZAP PHOTO에서 선택한 사진은 서버로 업로드되거나 저장되지 않습니다. ZAP LUCK에서 「이 기기에 기억하기」를 선택하면 생년월일이 이용자 브라우저의 로컬 저장소에만 저장되며, 운영자에게 전송되지 않고 선택을 해제하면 즉시 삭제됩니다. 화면 해상도, 운영체제, 언어, User-Agent 정보는 브라우저가 제공하는 값을 화면에 표시하는 용도로만 사용합니다.</p>
 
             <h2>2. 외부 서비스로 전송되는 정보</h2>
             <div class="tw"><table>
@@ -122,7 +122,7 @@
             <p class="meta">이전 버전: 2026년 11월 15일 (웹 게임 서비스 기준) · 종전 웹 게임 서비스는 2026년 11월 30일 종료되었으며, 게임 랭킹 기록(닉네임·점수·플레이 기록)은 같은 날 모두 파기했습니다.</p>
         </div>
     </main>
-    <footer>© 2026 ZAPPYING · <a href="./">홈</a> · <a href="https://ip.zappying.com/">ZAP IP</a> · <a href="https://qr.zappying.com/">ZAP QR</a> · <a href="https://photo.zappying.com/">ZAP PHOTO</a> · <a href="https://calc.zappying.com/">ZAP CALC</a></footer>
+    <footer>© 2026 ZAPPYING · <a href="./">홈</a> · <a href="https://ip.zappying.com/">ZAP IP</a> · <a href="https://qr.zappying.com/">ZAP QR</a> · <a href="https://photo.zappying.com/">ZAP PHOTO</a> · <a href="https://calc.zappying.com/">ZAP CALC</a> · <a href="https://luck.zappying.com/">ZAP LUCK</a></footer>
     <script>
         function applyThemeIcon() { const i = document.getElementById('theme-icon'); if (i) i.className = document.documentElement.classList.contains('light') ? 'fa-solid fa-moon' : 'fa-solid fa-sun'; }
         function toggleTheme() { const r = document.documentElement; const l = !r.classList.contains('light'); r.classList.toggle('light', l); r.classList.toggle('dark', !l); try { localStorage.setItem('zapip-theme', l ? 'light' : 'dark'); } catch (e) {} applyThemeIcon(); }
