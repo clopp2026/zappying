@@ -1,217 +1,92 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-adsense-account" content="ca-pub-3011863730405213">
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3011863730405213" crossorigin="anonymous"></script>
-    <title>ZAPPYING - Fast, free web tools</title>
-    <meta name="description" content="ZAPPYING is a collection of free web tools — check your IP address, create QR codes, compress photos, calculate take-home pay and more, right in your browser with no install or sign-up.">
-    <link rel="canonical" href="https://zappying.com/en/">
-    <link rel="alternate" hreflang="ko" href="https://zappying.com/">
-    <link rel="alternate" hreflang="en" href="https://zappying.com/en/">
-    <link rel="alternate" hreflang="x-default" href="https://zappying.com/en/">
-    <link rel="icon" href="../favicon.ico" sizes="48x48">
-    <link rel="icon" href="../favicon-192.png" type="image/png" sizes="192x192">
-    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-    <meta name="theme-color" content="#090d16">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="ZAPPYING - Fast, free web tools">
-    <meta property="og:description" content="ZAPPYING is a collection of free web tools — check your IP address, create QR codes, compress photos, calculate take-home pay and more, right in your browser with no install or sign-up.">
-    <meta property="og:url" content="https://zappying.com/en/">
-    <meta property="og:image" content="https://zappying.com/og-en.png">
-    <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "ZAPPYING", "url": "https://zappying.com/en/", "inLanguage": "en", "description": "ZAPPYING is a collection of free web tools — check your IP address, create QR codes, compress photos, calculate take-home pay and more, right in your browser with no install or sign-up."}</script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <script>
-        try { if (localStorage.getItem('zapip-theme') === 'light') { document.documentElement.classList.remove('dark'); document.documentElement.classList.add('light'); } } catch (e) {}
-    </script>
-    <style>
-        :root { --bg:#090d16; --bg2:#0f172a; --card:#0f172a; --well:#090d16; --border:#1e293b; --text:#cbd5e1; --head:#ffffff; --muted:#94a3b8; --dim:#64748b; --em:#34d399; --em-strong:#10b981; --cy:#22d3ee; --glow1:rgba(16,185,129,.12); --glow2:rgba(6,182,212,.10); color-scheme:dark; }
-        html.light { --bg:#f1f5f9; --bg2:#ffffff; --card:#ffffff; --well:#f8fafc; --border:#e2e8f0; --text:#334155; --head:#0f172a; --muted:#475569; --dim:#64748b; --em:#059669; --em-strong:#10b981; --cy:#0891b2; --glow1:rgba(16,185,129,.10); --glow2:rgba(6,182,212,.08); color-scheme:light; }
-        * { box-sizing:border-box; }
-        body { margin:0; background:radial-gradient(ellipse 45% 40% at 85% 0%, var(--glow1), transparent 70%) no-repeat, radial-gradient(ellipse 40% 35% at 0% 25%, var(--glow2), transparent 70%) no-repeat, var(--bg); color:var(--text); font-family:Inter,'Apple SD Gothic Neo','Malgun Gothic',sans-serif; -webkit-font-smoothing:antialiased; min-height:100vh; display:flex; flex-direction:column; }
-        a { color:inherit; text-decoration:none; }
-        .wrap { width:100%; max-width:1040px; margin:0 auto; padding:0 20px; }
-        header { position:sticky; top:0; z-index:10; border-bottom:1px solid var(--border); background:color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter:blur(10px); }
-        header .wrap { height:64px; display:flex; align-items:center; justify-content:space-between; }
-        .logo { display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px; color:var(--head); letter-spacing:-.02em; }
-        .logo-mark { width:36px; height:36px; border-radius:12px; display:grid; place-items:center; background:linear-gradient(135deg,#10b981,#06b6d4); color:#090d16; }
-        .actions { display:flex; align-items:center; gap:10px; }
-        .lang { display:flex; border:1px solid var(--border); background:var(--bg2); border-radius:999px; padding:2px; font:600 12px 'JetBrains Mono',monospace; }
-        .lang span, .lang a { padding:4px 10px; border-radius:999px; color:var(--dim); }
-        .lang .on { background:var(--em-strong); color:#020617; }
-        .icon-btn { width:40px; height:40px; border-radius:12px; border:1px solid var(--border); background:var(--bg2); color:var(--muted); cursor:pointer; font-size:15px; }
-        .icon-btn:hover { color:var(--head); }
-        .hero { position:relative; padding:72px 0 56px; text-align:center; }
-        .badge { display:inline-block; font:600 12px 'JetBrains Mono',monospace; color:var(--em); border:1px solid color-mix(in srgb, var(--em) 30%, transparent); background:color-mix(in srgb, var(--em) 8%, transparent); padding:6px 12px; border-radius:999px; }
-        h1 { margin:20px 0 16px; font-size:clamp(34px,6vw,60px); line-height:1.1; letter-spacing:-.03em; color:var(--head); font-weight:800; }
-        h1 span { background:linear-gradient(90deg,var(--em),var(--cy)); -webkit-background-clip:text; background-clip:text; color:transparent; }
-        .lead { max-width:780px; margin:0 auto; font-size:17px; line-height:1.75; color:var(--muted); word-break:keep-all; overflow-wrap:break-word; text-wrap:balance; }
-        .lead .nw { white-space:nowrap; }
-        h1 { word-break:keep-all; }
-        main { flex:1; }
-        section { position:relative; }
-        .sec-h { font:600 12px 'JetBrains Mono',monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--em); margin:0 0 14px; }
-        .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
-        .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:24px; }
-        .tool { display:flex; flex-direction:column; gap:10px; transition:transform .15s, border-color .15s; }
-        a.tool:hover { transform:translateY(-2px); border-color:color-mix(in srgb, var(--em) 50%, var(--border)); }
-        .tool.disabled { opacity:.75; }
-        .tool-top { display:flex; align-items:center; justify-content:space-between; }
-        .icon { width:48px; height:48px; border-radius:14px; display:grid; place-items:center; font-size:20px; background:linear-gradient(135deg,#10b981,#06b6d4); color:#090d16; }
-        .disabled .icon { background:var(--well); color:var(--dim); border:1px solid var(--border); }
-        .status { font:700 11px 'JetBrains Mono',monospace; padding:4px 10px; border-radius:999px; border:1px solid var(--border); color:var(--dim); display:inline-flex; align-items:center; gap:6px; }
-        .status.live { color:var(--em); border-color:color-mix(in srgb, var(--em) 35%, transparent); }
-        .dot { width:7px; height:7px; border-radius:50%; background:var(--em); animation:pulse 1.6s infinite; }
-        @keyframes pulse { 50% { opacity:.35; } }
-        .tool h3 { margin:6px 0 0; font-size:22px; color:var(--head); letter-spacing:-.01em; }
-        .tag { margin:0; font-weight:600; color:var(--em); font-size:14px; }
-        .text { margin:0; color:var(--muted); font-size:15px; line-height:1.65; }
-        .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:2px; }
-        .chip { font:500 12px 'JetBrains Mono',monospace; padding:4px 9px; border-radius:8px; background:var(--well); border:1px solid var(--border); color:var(--dim); }
-        .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
-        .btn { margin-top:auto; align-self:flex-start; display:inline-flex; align-items:center; gap:8px; padding:10px 16px; border-radius:12px; background:var(--em-strong); color:#020617; font-weight:700; font-size:14px; }
-        .foot { margin-top:auto; padding-top:8px; }
-        .btn.ghost { background:transparent; border:1px dashed var(--border); color:var(--dim); }
-        .why { margin-top:56px; }
-        .why-item i { color:var(--em); font-size:20px; }
-        .why-item h4 { margin:12px 0 6px; color:var(--head); font-size:17px; }
-        .why-item p { margin:0; color:var(--muted); font-size:14px; line-height:1.65; }
-        footer { margin-top:72px; border-top:1px solid var(--border); padding:28px 0; font-size:13px; color:var(--dim); }
-        footer .wrap { display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; }
-        footer a:hover { color:var(--head); }
-        @media (max-width:640px) { .hero { padding:48px 0 40px; } .lead { font-size:15.5px; padding:0 4px; } .lead .br-md { display:none; } .card { padding:20px; } }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-adsense-account" content="ca-pub-3011863730405213">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3011863730405213" crossorigin="anonymous"></script>
+<title>ZAPPYING - Fast, free web tools</title>
+<meta name="description" content="ZAPPYING is a collection of free web tools — check your IP address, create QR codes, compress photos, calculate take-home pay and more, right in your browser with no install or sign-up.">
+<link rel="canonical" href="https://zappying.com/en/">
+<link rel="alternate" hreflang="ko" href="https://zappying.com/">
+<link rel="alternate" hreflang="en" href="https://zappying.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://zappying.com/en/">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ZAPPYING - Fast, free web tools">
+<meta property="og:description" content="ZAPPYING is a collection of free web tools — check your IP address, create QR codes, compress photos, calculate take-home pay and more, right in your browser with no install or sign-up.">
+<meta property="og:url" content="https://zappying.com/en/">
+<meta property="og:image" content="https://zappying.com/og-en.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "ZAPPYING", "url": "https://zappying.com/en/", "inLanguage": "en", "description": "ZAPPYING is a collection of free web tools — check your IP address, create QR codes, compress photos, calculate take-home pay and more, right in your browser with no install or sign-up."}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#111;font-family:'Noto Sans KR',Pretendard,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1440px;margin:0 auto;padding:0 clamp(14px,2.8vw,40px)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.grain{position:relative;isolation:isolate;background:#111;color:#fff}
+.grain::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:.5;mix-blend-mode:screen;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 2.2 -1.45'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+header{border-bottom:3px solid #111;background:#fff;position:sticky;top:0;z-index:20}
+header .wrap{height:64px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;letter-spacing:-.03em}
+.logo svg{width:34px;height:34px}
+.lang{display:flex;border:3px solid #111;border-radius:999px;overflow:hidden;font-weight:900;font-size:13px}
+.lang span,.lang a{padding:5px 12px}.lang .on{background:#111;color:#fff}
+.mega{position:relative;padding:clamp(16px,3vw,36px) 0 0}
+.mega h1{margin:0;font-weight:900;font-size:clamp(60px,20.6vw,300px);line-height:.82;letter-spacing:-.075em;text-align:center;white-space:nowrap}
+.stk{position:absolute;right:clamp(6px,3vw,50px);top:clamp(4px,2.4vw,36px);background:#111;color:#fff;font-weight:900;font-size:clamp(12px,1.7vw,24px);padding:.5em 1.1em;border-radius:999px;transform:rotate(10deg);letter-spacing:.02em}
+.sub{margin:clamp(14px,2vw,26px) 0 clamp(16px,2.2vw,30px);font-size:clamp(17px,2.1vw,30px);font-weight:800;letter-spacing:-.03em}
+.mq{overflow:hidden;white-space:nowrap;padding:12px 0;font-weight:800;font-size:clamp(15px,1.7vw,24px)}
+.mq div{display:inline-block;animation:mq 30s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,2.2vw,32px);margin:clamp(22px,3vw,44px) 0}
+.t{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(250px,28vw,400px);border:4px solid #111;border-radius:30px;padding:clamp(20px,2.4vw,34px);overflow:hidden;transition:transform .15s,box-shadow .15s}
+.t.w2{grid-column:span 3}.t.w3{grid-column:span 2}
+.t:hover{transform:translate(-4px,-4px);box-shadow:8px 8px 0 #111}
+.t svg{position:absolute;right:clamp(20px,2.4vw,34px);top:clamp(20px,2.4vw,34px);width:clamp(110px,16vw,230px);height:auto;z-index:1}
+.t.w3 svg{width:clamp(110px,14vw,210px)}
+.t h3{position:relative;z-index:2;margin:0;font-weight:900;font-size:clamp(54px,6.6vw,96px);line-height:.95;letter-spacing:-.05em}
+.t.w3 h3{font-size:clamp(50px,5.2vw,76px)}
+.t p{position:relative;z-index:2;margin:10px 70px 0 2px;font-weight:700;font-size:clamp(15px,1.6vw,22px)}
+.go{position:absolute;right:clamp(20px,2.4vw,30px);bottom:clamp(20px,2.4vw,30px);z-index:2;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#111;color:#fff;font-weight:900;font-size:28px}
+.grain .go{background:#fff;color:#111}
+.new{position:absolute;z-index:5;right:clamp(40px,8vw,130px);top:-26px;width:108px;height:108px;border-radius:50%;background:#fff;border:4px solid #111;display:grid;place-items:center;font-weight:900;font-size:26px;transform:rotate(-12deg)}
+.pickwrap{position:relative;grid-column:span 3;display:grid}.pickwrap .t{grid-column:auto}
+.ad{border:3px dashed #111;border-radius:30px;min-height:110px;display:grid;place-items:center;font-weight:800;font-size:13px;color:#555;margin-bottom:clamp(22px,3vw,44px)}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2.2vw,32px)}
+.why div{border-top:4px solid #111;padding-top:16px}.why b{display:block;font-size:22px;font-weight:900;letter-spacing:-.03em;margin-bottom:6px}.why p{margin:0;font-size:15px;color:#444;font-weight:500;line-height:1.65}
+.why-h{font-weight:900;font-size:clamp(30px,4vw,54px);letter-spacing:-.05em;margin:clamp(30px,5vw,70px) 0 20px}
+footer{margin-top:clamp(40px,6vw,90px);border-top:3px solid #111;padding:22px 0 40px;font-size:13px;font-weight:700}
+footer .wrap{display:flex;justify-content:space-between;gap:12px}footer a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:860px){.t.w2,.t.w3,.pickwrap{grid-column:1/-1}.why{grid-template-columns:1fr}}
+@media(max-width:520px){.t{min-height:220px;border-radius:24px;border-width:3px}.t svg,.t.w3 svg{width:104px}.go{width:48px;height:48px;font-size:22px}.new{width:80px;height:80px;font-size:19px;top:-18px}.t:hover{transform:none;box-shadow:none}}
+</style>
 </head>
 <body>
-    <header>
-        <div class="wrap">
-            <a class="logo" href="./"><span class="logo-mark"><i class="fa-solid fa-bolt"></i></span>ZAPPYING</a>
-            <div class="actions">
-                <div class="lang"><a href="../" hreflang="ko">KO</a><span class="on">EN</span></div>
-                <button class="icon-btn" onclick="toggleTheme()" title="Toggle light / dark mode" aria-label="Toggle light / dark mode"><i id="theme-icon" class="fa-solid fa-sun"></i></button>
-            </div>
-        </div>
-    </header>
-
-    <main>
-        <section class="hero">
-            <div class="wrap">
-                <span class="badge">Free · No install · No sign-up</span>
-                <h1>The tool you need,<br><span>in a flash.</span></h1>
-                <p class="lead">Small, free web tools that get everyday tasks done right in your browser — no install, no account.</p>
-            </div>
-        </section>
-
-        <section class="wrap" aria-labelledby="tools-h">
-            <h2 id="tools-h" class="sr-only">Tools</h2>
-            <div class="grid">
-            <a class="card tool" href="https://ip.zappying.com/en/">
-                <div class="tool-top">
-                    <div class="icon"><i class="fa-solid fa-globe"></i></div>
-                    <span class="status live"><span class="dot"></span>LIVE</span>
-                </div>
-                <h3>ZAP IP</h3>
-                <p class="tag">What is my IP address?</p>
-                <p class="text">See your public IP, ISP and location the moment the page opens, plus a subnet calculator, DNS lookup and URL parser in one place.</p>
-                <div class="chips"><span class="chip">Public IP</span><span class="chip">Subnet calculator</span><span class="chip">DNS lookup</span><span class="chip">URL parser</span></div>
-                <div class="foot"><span class="btn">Open <i class="fa-solid fa-arrow-right"></i></span></div>
-            </a>
-            <a class="card tool" href="https://qr.zappying.com/en/">
-                <div class="tool-top">
-                    <div class="icon"><i class="fa-solid fa-qrcode"></i></div>
-                    <span class="status live"><span class="dot"></span>LIVE</span>
-                </div>
-                <h3>ZAP QR</h3>
-                <p class="tag">QR code generator</p>
-                <p class="text">Turn links, text, Wi-Fi details and contacts into QR codes, customize colors and size, and save as PNG or SVG.</p>
-                <div class="chips"><span class="chip">Link QR</span><span class="chip">Wi-Fi QR</span><span class="chip">PNG/SVG download</span></div>
-                <div class="foot"><span class="btn">Open <i class="fa-solid fa-arrow-right"></i></span></div>
-            </a>
-            <a class="card tool" href="https://photo.zappying.com/en/">
-                <div class="tool-top">
-                    <div class="icon"><i class="fa-solid fa-image"></i></div>
-                    <span class="status live"><span class="dot"></span>LIVE</span>
-                </div>
-                <h3>ZAP PHOTO</h3>
-                <p class="tag">Photo tools</p>
-                <p class="text">Compress photos, convert iPhone HEIC to JPG, crop ID photos to size and remove hidden GPS location data, right in your browser with no uploads.</p>
-                <div class="chips"><span class="chip">Compress</span><span class="chip">HEIC to JPG</span><span class="chip">ID photo</span><span class="chip">Remove EXIF</span></div>
-                <div class="foot"><span class="btn">Open <i class="fa-solid fa-arrow-right"></i></span></div>
-            </a>
-            <a class="card tool" href="https://calc.zappying.com/en/">
-                <div class="tool-top">
-                    <div class="icon"><i class="fa-solid fa-calculator"></i></div>
-                    <span class="status live"><span class="dot"></span>LIVE</span>
-                </div>
-                <h3>ZAP CALC</h3>
-                <p class="tag">Life calculators</p>
-                <p class="text">Korean take-home pay, severance and electricity bills with 2026 rates, plus an average-down cost calculator for stocks and crypto, age and D-day.</p>
-                <div class="chips"><span class="chip">Take-home pay</span><span class="chip">Severance</span><span class="chip">Average cost</span><span class="chip">Power bill</span></div>
-                <div class="foot"><span class="btn">Open <i class="fa-solid fa-arrow-right"></i></span></div>
-            </a>
-            <a class="card tool" href="https://luck.zappying.com/en/">
-                <div class="tool-top">
-                    <div class="icon"><i class="fa-solid fa-clover"></i></div>
-                    <span class="status live"><span class="dot"></span>LIVE</span>
-                </div>
-                <h3>ZAP LUCK</h3>
-                <p class="tag">Daily fortune</p>
-                <p class="text">Your daily fortune from Korean Saju by birthday, plus Chinese zodiac and Moon-based horoscopes. Just for fun, updated every day.</p>
-                <div class="chips"><span class="chip">Daily fortune</span><span class="chip">Chinese zodiac</span><span class="chip">Horoscope</span></div>
-                <div class="foot"><span class="btn">Open <i class="fa-solid fa-arrow-right"></i></span></div>
-            </a>
-            </div>
-        </section>
-
-        <section class="wrap why" aria-labelledby="why-h">
-            <h2 id="why-h" class="sec-h">How we build ZAPPYING tools</h2>
-            <div class="grid">
-                <div class="card why-item">
-                    <i class="fa-solid fa-gauge-high"></i>
-                    <h4>Fast</h4>
-                    <p>Lightweight pages that show results the moment they open.</p>
-                </div>
-                <div class="card why-item">
-                    <i class="fa-solid fa-user-shield"></i>
-                    <h4>Private</h4>
-                    <p>Calculations run in your browser wherever possible, and inputs are never stored on a server.</p>
-                </div>
-                <div class="card why-item">
-                    <i class="fa-solid fa-mobile-screen"></i>
-                    <h4>Anywhere</h4>
-                    <p>Works the same on desktop, tablet and phone.</p>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="wrap">
-            <span>© 2026 ZAPPYING</span>
-            <a href="../privacy.html">Privacy Policy</a>
-        </div>
-    </footer>
-
-    <script>
-        function applyThemeIcon() {
-            const icon = document.getElementById('theme-icon');
-            if (icon) icon.className = document.documentElement.classList.contains('light') ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
-        }
-        function toggleTheme() {
-            const root = document.documentElement;
-            const toLight = !root.classList.contains('light');
-            root.classList.toggle('light', toLight);
-            root.classList.toggle('dark', !toLight);
-            try { localStorage.setItem('zapip-theme', toLight ? 'light' : 'dark'); } catch (e) {}
-            applyThemeIcon();
-        }
-        applyThemeIcon();
-    </script>
+<header><div class="wrap"><a class="logo" href="./"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#111"/>
+<path d="M24 22H78V36L54 47H68L36 64H76V78H22V64L46 53H32L64 36H24Z" fill="#fff"/></svg><span>ZAPPYING</span></a><div class="lang"><a href="../" hreflang="ko">KO</a><span class="on">EN</span></div></div></header>
+<div class="wrap">
+<section class="mega"><h1>ZAPPYING</h1><span class="stk">FREE TOOLS</span><p class="sub">Tiny free tools. No install, no sign-up.</p></section>
+</div>
+<div class="mq grain" aria-hidden="true"><div>What is my IP address? &nbsp;✦&nbsp; QR code generator &nbsp;✦&nbsp; Photo tools &nbsp;✦&nbsp; Life calculators &nbsp;✦&nbsp; Daily fortune &nbsp;✦&nbsp; What is my IP address? &nbsp;✦&nbsp; QR code generator &nbsp;✦&nbsp; Photo tools &nbsp;✦&nbsp; Life calculators &nbsp;✦&nbsp; Daily fortune &nbsp;✦&nbsp; What is my IP address? &nbsp;✦&nbsp; QR code generator &nbsp;✦&nbsp; Photo tools &nbsp;✦&nbsp; Life calculators &nbsp;✦&nbsp; Daily fortune &nbsp;✦&nbsp; What is my IP address? &nbsp;✦&nbsp; QR code generator &nbsp;✦&nbsp; Photo tools &nbsp;✦&nbsp; Life calculators &nbsp;✦&nbsp; Daily fortune &nbsp;✦&nbsp; What is my IP address? &nbsp;✦&nbsp; QR code generator &nbsp;✦&nbsp; Photo tools &nbsp;✦&nbsp; Life calculators &nbsp;✦&nbsp; Daily fortune &nbsp;✦&nbsp; What is my IP address? &nbsp;✦&nbsp; QR code generator &nbsp;✦&nbsp; Photo tools &nbsp;✦&nbsp; Life calculators &nbsp;✦&nbsp; Daily fortune &nbsp;✦&nbsp; </div></div>
+<main class="wrap">
+<h2 class="sr-only">Tools</h2>
+<div class="bento"><a class="t w2 grain" href="https://ip.zappying.com/en/"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6C29 6 14 21 14 41C14 64 50 96 50 96S86 64 86 41C86 21 71 6 50 6Z" fill="#fff"/>
+<path d="M56 18L36 46H49L43 66L64 37H51Z" fill="#111"/></svg><h3>IP</h3><p>What is my IP address?</p><span class="go" aria-hidden="true">→</span></a><a class="t w2" href="https://qr.zappying.com/en/"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="#111"><rect x="6" y="6" width="38" height="38" rx="8"/><rect x="56" y="6" width="38" height="38" rx="8"/><rect x="6" y="56" width="38" height="38" rx="8"/>
+<path d="M78 54L58 78H72L66 96L92 70H78Z"/></g>
+<g fill="#fff"><rect x="17" y="17" width="16" height="16" rx="3"/><rect x="67" y="17" width="16" height="16" rx="3"/><rect x="17" y="67" width="16" height="16" rx="3"/></g></svg><h3>QR</h3><p>QR code generator</p><span class="go" aria-hidden="true">→</span></a><a class="t w3" href="https://photo.zappying.com/en/"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><clipPath id="ap796"><circle cx="50" cy="50" r="38"/></clipPath></defs><circle cx="50" cy="50" r="46" fill="#111"/><g clip-path="url(#ap796)"><line x1="65.0" y1="50.0" x2="95.0" y2="102.0" stroke="#fff" stroke-width="6"/><line x1="57.5" y1="63.0" x2="27.5" y2="115.0" stroke="#fff" stroke-width="6"/><line x1="42.5" y1="63.0" x2="-17.5" y2="63.0" stroke="#fff" stroke-width="6"/><line x1="35.0" y1="50.0" x2="5.0" y2="-2.0" stroke="#fff" stroke-width="6"/><line x1="42.5" y1="37.0" x2="72.5" y2="-15.0" stroke="#fff" stroke-width="6"/><line x1="57.5" y1="37.0" x2="117.5" y2="37.0" stroke="#fff" stroke-width="6"/></g></svg><h3>PHOTO</h3><p>Photo tools</p><span class="go" aria-hidden="true">→</span></a><a class="t w3 grain" href="https://calc.zappying.com/en/"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="#fff"><rect x="4" y="4" width="44" height="44" rx="12"/><rect x="52" y="4" width="44" height="44" rx="22"/><rect x="4" y="52" width="44" height="44" rx="22"/><rect x="52" y="52" width="44" height="44" rx="12"/></g>
+<g fill="#111"><rect x="15" y="22" width="22" height="8"/><rect x="22" y="15" width="8" height="22"/><rect x="63" y="22" width="22" height="8"/>
+<rect x="15" y="70" width="22" height="8" transform="rotate(45 26 74)"/><rect x="15" y="70" width="22" height="8" transform="rotate(-45 26 74)"/><rect x="63" y="64" width="22" height="7"/><rect x="63" y="77" width="22" height="7"/></g></svg><h3>CALC</h3><p>Life calculators</p><span class="go" aria-hidden="true">→</span></a><a class="t w3" href="https://luck.zappying.com/en/"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="#111"><g transform="rotate(0 50 50)"><path d="M47 47H22A14 14 0 0 1 8 33V22A14 14 0 0 1 22 8H33A14 14 0 0 1 47 22Z"/></g><g transform="rotate(90 50 50)"><path d="M47 47H22A14 14 0 0 1 8 33V22A14 14 0 0 1 22 8H33A14 14 0 0 1 47 22Z"/></g><g transform="rotate(180 50 50)"><path d="M47 47H22A14 14 0 0 1 8 33V22A14 14 0 0 1 22 8H33A14 14 0 0 1 47 22Z"/></g><g transform="rotate(270 50 50)"><path d="M47 47H22A14 14 0 0 1 8 33V22A14 14 0 0 1 22 8H33A14 14 0 0 1 47 22Z"/></g></g></svg><h3>LUCK</h3><p>Daily fortune</p><span class="go" aria-hidden="true">→</span></a></div>
+<div class="ad">AD · Google AdSense</div>
+<h2 class="why-h">How we build ZAPPYING tools</h2>
+<div class="why"><div><b>Fast</b><p>Lightweight pages that show results the moment they open.</p></div><div><b>Private</b><p>Calculations run in your browser wherever possible, and inputs are never stored on a server.</p></div><div><b>Anywhere</b><p>Works the same on desktop, tablet and phone.</p></div></div>
+</main>
+<footer><div class="wrap"><span>© 2026 ZAPPYING</span><a href="../privacy.html">Privacy Policy</a></div></footer>
 </body>
 </html>
