@@ -74,7 +74,9 @@
         .text { margin:0; color:var(--muted); font-size:15px; line-height:1.65; }
         .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:2px; }
         .chip { font:500 12px 'JetBrains Mono',monospace; padding:4px 9px; border-radius:8px; background:var(--well); border:1px solid var(--border); color:var(--dim); }
-        .btn { margin-top:8px; align-self:flex-start; display:inline-flex; align-items:center; gap:8px; padding:10px 16px; border-radius:12px; background:var(--em-strong); color:#020617; font-weight:700; font-size:14px; }
+        .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+        .btn { margin-top:auto; align-self:flex-start; display:inline-flex; align-items:center; gap:8px; padding:10px 16px; border-radius:12px; background:var(--em-strong); color:#020617; font-weight:700; font-size:14px; }
+        .foot { margin-top:auto; padding-top:8px; }
         .btn.ghost { background:transparent; border:1px dashed var(--border); color:var(--dim); }
         .why { margin-top:56px; }
         .why-item i { color:var(--em); font-size:20px; }
@@ -107,7 +109,7 @@
         </section>
 
         <section class="wrap" aria-labelledby="tools-h">
-            <h2 id="tools-h" class="sec-h">도구</h2>
+            <h2 id="tools-h" class="sr-only">도구</h2>
             <div class="grid">
             <a class="card tool" href="https://ip.zappying.com/">
                 <div class="tool-top">
@@ -118,7 +120,7 @@
                 <p class="tag">내 IP 주소 확인</p>
                 <p class="text">접속하자마자 공인 IP, 통신사(ISP), 위치를 보여주고 서브넷 계산기, DNS 조회, URL 분석기까지 한곳에서 쓸 수 있어요.</p>
                 <div class="chips"><span class="chip">공인 IP</span><span class="chip">서브넷 계산기</span><span class="chip">DNS 조회</span><span class="chip">URL 분석</span></div>
-                <span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span>
+                <div class="foot"><span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span></div>
             </a>
             <a class="card tool" href="https://qr.zappying.com/">
                 <div class="tool-top">
@@ -129,7 +131,7 @@
                 <p class="tag">QR 코드 생성기</p>
                 <p class="text">링크, 텍스트, 와이파이, 연락처를 QR 코드로 바로 만들고 색상·크기를 바꿔 PNG·SVG로 저장할 수 있어요.</p>
                 <div class="chips"><span class="chip">링크 QR</span><span class="chip">와이파이 QR</span><span class="chip">PNG·SVG 저장</span></div>
-                <span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span>
+                <div class="foot"><span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span></div>
             </a>
             <a class="card tool" href="https://photo.zappying.com/">
                 <div class="tool-top">
@@ -140,7 +142,7 @@
                 <p class="tag">사진 도구</p>
                 <p class="text">사진 용량 줄이기, 아이폰 HEIC를 JPG로 변환, 증명사진 규격 맞추기, 사진 속 위치정보(EXIF) 삭제를 업로드 없이 브라우저에서 바로 해요.</p>
                 <div class="chips"><span class="chip">용량 줄이기</span><span class="chip">HEIC → JPG</span><span class="chip">증명사진</span><span class="chip">EXIF 삭제</span></div>
-                <span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span>
+                <div class="foot"><span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span></div>
             </a>
             <a class="card tool" href="https://calc.zappying.com/">
                 <div class="tool-top">
@@ -151,7 +153,7 @@
                 <p class="tag">생활 계산기</p>
                 <p class="text">2026년 요율로 연봉 실수령액·퇴직금·전기요금을 계산하고, 주식·코인 물타기 평단가와 만 나이·D-day도 바로 확인해요.</p>
                 <div class="chips"><span class="chip">연봉 실수령액</span><span class="chip">퇴직금</span><span class="chip">물타기 평단가</span><span class="chip">전기요금</span></div>
-                <span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span>
+                <div class="foot"><span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span></div>
             </a>
             <a class="card tool" href="https://luck.zappying.com/">
                 <div class="tool-top">
@@ -162,7 +164,7 @@
                 <p class="tag">오늘의 운세</p>
                 <p class="text">생년월일로 보는 사주 일진 운세와 띠별·별자리 운세를 매일 확인해요. 가볍게 웃으며 보는 하루 가이드예요.</p>
                 <div class="chips"><span class="chip">오늘의 운세</span><span class="chip">띠별 운세</span><span class="chip">별자리 운세</span></div>
-                <span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span>
+                <div class="foot"><span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span></div>
             </a>
             <a class="card tool" href="https://lotto.zappying.com/">
                 <div class="tool-top">
@@ -173,7 +175,7 @@
                 <p class="tag">로또 번호 생성기</p>
                 <p class="text">1회부터 최신 회차까지 역대 당첨번호 통계로 6가지 방식의 조합을 뽑고, 내 번호의 역대 당첨 이력도 확인해요.</p>
                 <div class="chips"><span class="chip">번호 생성</span><span class="chip">당첨 통계</span><span class="chip">당첨 확인</span></div>
-                <span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span>
+                <div class="foot"><span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span></div>
             </a>
             <a class="card tool" href="https://pick.zappying.com/">
                 <div class="tool-top">
@@ -184,7 +186,7 @@
                 <p class="tag">사다리 타기 · 룰렛</p>
                 <p class="text">커피 내기, 벌칙, 점심 메뉴, 순서 정하기를 사다리 타기와 룰렛으로 공평하게 정해요. 링크로 친구와 같은 설정을 나눌 수 있어요.</p>
                 <div class="chips"><span class="chip">사다리 타기</span><span class="chip">룰렛 돌리기</span><span class="chip">벌칙 정하기</span></div>
-                <span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span>
+                <div class="foot"><span class="btn">바로 열기 <i class="fa-solid fa-arrow-right"></i></span></div>
             </a>
             </div>
         </section>
