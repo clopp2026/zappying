@@ -74,7 +74,9 @@
         .text { margin:0; color:var(--muted); font-size:15px; line-height:1.65; }
         .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:2px; }
         .chip { font:500 12px 'JetBrains Mono',monospace; padding:4px 9px; border-radius:8px; background:var(--well); border:1px solid var(--border); color:var(--dim); }
-        .btn { margin-top:8px; align-self:flex-start; display:inline-flex; align-items:center; gap:8px; padding:10px 16px; border-radius:12px; background:var(--em-strong); color:#020617; font-weight:700; font-size:14px; }
+        .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+        .btn { margin-top:auto; align-self:flex-start; display:inline-flex; align-items:center; gap:8px; padding:10px 16px; border-radius:12px; background:var(--em-strong); color:#020617; font-weight:700; font-size:14px; }
+        .foot { margin-top:auto; padding-top:8px; }
         .btn.ghost { background:transparent; border:1px dashed var(--border); color:var(--dim); }
         .why { margin-top:56px; }
         .why-item i { color:var(--em); font-size:20px; }
@@ -107,7 +109,7 @@
         </section>
 
         <section class="wrap" aria-labelledby="tools-h">
-            <h2 id="tools-h" class="sec-h">Tools</h2>
+            <h2 id="tools-h" class="sr-only">Tools</h2>
             <div class="grid">
             <a class="card tool" href="https://ip.zappying.com/en/">
                 <div class="tool-top">
@@ -118,7 +120,7 @@
                 <p class="tag">What is my IP address?</p>
                 <p class="text">See your public IP, ISP and location the moment the page opens, plus a subnet calculator, DNS lookup and URL parser in one place.</p>
                 <div class="chips"><span class="chip">Public IP</span><span class="chip">Subnet calculator</span><span class="chip">DNS lookup</span><span class="chip">URL parser</span></div>
-                <span class="btn">Open <i class="fa-solid fa-arrow-right"></i></span>
+                <div class="foot"><span class="btn">Open <i class="fa-solid fa-arrow-right"></i></span></div>
             </a>
             <a class="card tool" href="https://qr.zappying.com/en/">
                 <div class="tool-top">
@@ -129,7 +131,7 @@
                 <p class="tag">QR code generator</p>
                 <p class="text">Turn links, text, Wi-Fi details and contacts into QR codes, customize colors and size, and save as PNG or SVG.</p>
                 <div class="chips"><span class="chip">Link QR</span><span class="chip">Wi-Fi QR</span><span class="chip">PNG/SVG download</span></div>
-                <span class="btn">Open <i class="fa-solid fa-arrow-right"></i></span>
+                <div class="foot"><span class="btn">Open <i class="fa-solid fa-arrow-right"></i></span></div>
             </a>
             <a class="card tool" href="https://photo.zappying.com/en/">
                 <div class="tool-top">
@@ -140,7 +142,7 @@
                 <p class="tag">Photo tools</p>
                 <p class="text">Compress photos, convert iPhone HEIC to JPG, crop ID photos to size and remove hidden GPS location data, right in your browser with no uploads.</p>
                 <div class="chips"><span class="chip">Compress</span><span class="chip">HEIC to JPG</span><span class="chip">ID photo</span><span class="chip">Remove EXIF</span></div>
-                <span class="btn">Open <i class="fa-solid fa-arrow-right"></i></span>
+                <div class="foot"><span class="btn">Open <i class="fa-solid fa-arrow-right"></i></span></div>
             </a>
             <a class="card tool" href="https://calc.zappying.com/en/">
                 <div class="tool-top">
@@ -151,7 +153,7 @@
                 <p class="tag">Life calculators</p>
                 <p class="text">Korean take-home pay, severance and electricity bills with 2026 rates, plus an average-down cost calculator for stocks and crypto, age and D-day.</p>
                 <div class="chips"><span class="chip">Take-home pay</span><span class="chip">Severance</span><span class="chip">Average cost</span><span class="chip">Power bill</span></div>
-                <span class="btn">Open <i class="fa-solid fa-arrow-right"></i></span>
+                <div class="foot"><span class="btn">Open <i class="fa-solid fa-arrow-right"></i></span></div>
             </a>
             <a class="card tool" href="https://luck.zappying.com/en/">
                 <div class="tool-top">
@@ -162,7 +164,7 @@
                 <p class="tag">Daily fortune</p>
                 <p class="text">Your daily fortune from Korean Saju by birthday, plus Chinese zodiac and Moon-based horoscopes. Just for fun, updated every day.</p>
                 <div class="chips"><span class="chip">Daily fortune</span><span class="chip">Chinese zodiac</span><span class="chip">Horoscope</span></div>
-                <span class="btn">Open <i class="fa-solid fa-arrow-right"></i></span>
+                <div class="foot"><span class="btn">Open <i class="fa-solid fa-arrow-right"></i></span></div>
             </a>
             </div>
         </section>
