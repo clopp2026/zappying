@@ -71,12 +71,13 @@ input[type=checkbox]:checked::after{content:'';width:5px;height:10px;border:soli
 
         <div class="card">
             <h2>1. Data processed in your browser</h2>
-            <p>Calculations and conversions such as subnet calculation, URL parsing, QR code generation (ZAP QR) and photo compression, HEIC conversion, ID photo cropping and EXIF removal (ZAP PHOTO), fortune and name-match calculations (ZAP LUCK), ladder games and roulette (ZAP PICK) and PDF merging, splitting, compression and photo-to-PDF conversion (ZAP PDF) run entirely in your browser and are never sent to us. Photos you choose in ZAP PHOTO and PDFs or photos you choose in ZAP PDF are never uploaded or stored. If you turn on ‘remember on this device’ in ZAP LUCK, your date of birth is kept only in your browser’s local storage, is never sent to us, and is deleted as soon as you turn the option off. Screen resolution, operating system, language and User-Agent values are read from your browser only to display them on the page.</p>
+            <p>Calculations and conversions such as subnet calculation, URL parsing, QR code generation (ZAP QR) and photo compression, HEIC conversion, ID photo cropping, EXIF removal and blurring private info (ZAP PHOTO), fortune and name-match calculations (ZAP LUCK), ladder games and roulette (ZAP PICK) and PDF merging, splitting, compression and photo-to-PDF conversion (ZAP PDF) run entirely in your browser and are never sent to us. Photos you choose in ZAP PHOTO and PDFs or photos you choose in ZAP PDF are never uploaded or stored. If you turn on ‘remember on this device’ in ZAP LUCK, your date of birth is kept only in your browser’s local storage, is never sent to us, and is deleted as soon as you turn the option off. Screen resolution, operating system, language and User-Agent values are read from your browser only to display them on the page.</p>
 
             <h2>2. Data sent to third-party services</h2>
             <div class="tw"><table>
                 <tr><th>Feature</th><th>Service</th><th>Data sent</th></tr>
                 <tr><td>Public IP, ISP and location (ZAP IP)</td><td>ipify, ipwho.is, ipapi.co</td><td>Your IP address (sent automatically with the request)</td></tr>
+                <tr><td>Internet speed and ping test (ZAP IP, only when you press the button)</td><td>Cloudflare speed test servers (speed.cloudflare.com)</td><td>Your IP address and random test data (results are not stored)</td></tr>
                 <tr><td>DNS lookup (ZAP IP)</td><td>Cloudflare DNS-over-HTTPS</td><td>The domain you enter, your IP address</td></tr>
                 <tr><td>Page display</td><td>Google Fonts, cdnjs, jsDelivr</td><td>IP address, browser information</td></tr>
             </table></div>
